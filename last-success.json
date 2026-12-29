@@ -1,7 +1,7 @@
 {
   "status": "success",
   "phase": "complete",
-  "startedAt": "2026-12-28T08:01:55.212957+00:00",
+  "startedAt": "2026-12-29T00:24:11.880878+00:00",
   "studio": "wangshuyang2126/fund-panorama-wsy",
   "url": "https://modelscope.cn/studios/wangshuyang2126/fund-panorama-wsy",
   "pushed": true,
@@ -9,14 +9,14 @@
   "verified": true,
   "automaticRollback": false,
   "insuranceVersion": "20261116T105602-ecdd86e4",
-  "version": "gh-52252650563-1",
-  "dataDate": "2026-12-28",
+  "version": "gh-52413165304-1",
+  "dataDate": "2026-12-29",
   "assetCount": 35,
-  "indexQuotesCollectedAt": "2026-12-28T16:01:53+08:00",
+  "indexQuotesCollectedAt": "2026-12-29T08:24:10+08:00",
   "indexQuotesAvailable": 9,
-  "previousCommit": "4559eeefd95e4ec7dc45b99012efe5ce18f8afcd",
-  "commit": "89ecaeb090e89d8ec0757b790595b4fa1fd12729",
+  "previousCommit": "89ecaeb090e89d8ec0757b790595b4fa1fd12729",
+  "commit": "6de838de81be88f1128a91ddcf8ace2db3f77c14",
   "runtimeStatus": "Running",
   "runtimeHost": "https://wangshuyang2126-fund-panorama-wsy.ms.show",
-  "completedAt": "2026-12-28T08:10:45.784206+00:00"
+  "completedAt": "2026-12-29T00:30:50.542032+00:00"
 }
