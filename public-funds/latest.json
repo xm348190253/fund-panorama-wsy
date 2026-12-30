@@ -1,8 +1,8 @@
 {
-  "version": "pf1-gh-52675464851-1",
-  "sourceVersion": "gh-52675464851-1",
+  "version": "pf1-gh-52691132417-1",
+  "sourceVersion": "gh-52691132417-1",
   "dataDate": "2026-12-30",
-  "sourceGeneratedAt": "2026-12-30T12:01:24+08:00",
-  "manifestSha256": "0d2e13d3bc9726a1d9a18855d097d5d977eb5b84d7a1d41881a7411079412075",
+  "sourceGeneratedAt": "2026-12-30T14:01:49+08:00",
+  "manifestSha256": "282d9a2f485f61e4f9dc096160eb5973d831a7225485686f5aaa1fe95245cbfd",
   "distribution": "public-funds"
 }
